@@ -1,0 +1,10 @@
+name: Go backend scaffold
+
+on:
+  workflow_dispatch:
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Go backend CI is not configured yet."

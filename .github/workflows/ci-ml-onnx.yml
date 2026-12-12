@@ -1,0 +1,10 @@
+name: ML engine scaffold
+
+on:
+  workflow_dispatch:
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "ML engine CI is not configured yet."

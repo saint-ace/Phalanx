@@ -1,0 +1,10 @@
+name: Supply chain scaffold
+
+on:
+  workflow_dispatch:
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Supply-chain signing is not configured yet."

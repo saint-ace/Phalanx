@@ -1,0 +1,4 @@
+// Placeholder for the Phalanx containment wire contract.
+syntax = "proto3";
+
+package phalanx.v1;

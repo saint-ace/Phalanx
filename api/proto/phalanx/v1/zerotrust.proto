@@ -1,0 +1,4 @@
+// Placeholder for the Phalanx zero-trust wire contract.
+syntax = "proto3";
+
+package phalanx.v1;

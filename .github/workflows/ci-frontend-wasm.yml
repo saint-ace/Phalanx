@@ -1,0 +1,10 @@
+name: Frontend scaffold
+
+on:
+  workflow_dispatch:
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Frontend CI is not configured yet."

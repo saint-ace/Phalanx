@@ -1,0 +1,9 @@
+[project]
+name = "phalanx-ml-engine"
+version = "0.1.0"
+description = "Placeholder package for the Phalanx ML engine."
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
